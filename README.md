@@ -11,10 +11,7 @@
 <p align="center">
   <a href="https://cupid-blog.pages.dev/fall/"><img alt="Website: cupid-blog.pages.dev" src="https://img.shields.io/badge/Website-cupid--blog.pages.dev-3FF0C4?style=for-the-badge&labelColor=02062B"></a>
   <a href="https://x.com/cupid1107"><img alt="X: @cupid1107" src="https://img.shields.io/badge/X-%40cupid1107-7F9BFF?style=for-the-badge&labelColor=02062B"></a>
-  <a href="https://cupid-blog.pages.dev/feed.xml"><img alt="Blog feed (Atom)" src="https://img.shields.io/badge/Feed-Atom-FFB35C?style=for-the-badge&labelColor=02062B"></a>
-  <!-- Add more when they are public, in the same style, e.g.
-  <a href="https://www.linkedin.com/in/YOUR-ID/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-YOUR--ID-7F9BFF?style=for-the-badge&labelColor=02062B"></a>
-  -->
+  <a href="https://www.linkedin.com/in/cupid-j-ie-9254323b3/"><img alt="LinkedIn: Cupid" src="https://img.shields.io/badge/LinkedIn-Cupid-FFB35C?style=for-the-badge&labelColor=02062B"></a>
 </p>
 
 <br>
