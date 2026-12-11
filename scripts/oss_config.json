@@ -1,0 +1,7 @@
+{
+  "_comment": "Repositories left out of the Open source section (practice repos with placeholder PR titles). Remove a line to show it again.",
+  "exclude_repos": [
+    "Maty1ek/First-Project",
+    "whale311/SDC_Run-"
+  ]
+}
