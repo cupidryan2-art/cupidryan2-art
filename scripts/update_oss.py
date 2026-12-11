@@ -1,8 +1,7 @@
 """Refresh the "Open source" section of README.md.
 
-Lists pull requests by USER in repositories owned by someone else:
-  * Merged     - merged pull requests
-  * In review  - open pull requests and open issues
+Lists pull requests by USER that were merged into repositories owned by
+someone else.
 
     GITHUB_TOKEN=... python scripts/update_oss.py
 
@@ -29,7 +28,6 @@ query($q: String!, $cursor: String) {
     nodes {
       __typename
       ... on PullRequest { number title url mergedAt createdAt repository { nameWithOwner owner { login } } }
-      ... on Issue { number title url createdAt repository { nameWithOwner owner { login } } }
     }
   }
 }
@@ -68,30 +66,18 @@ def external(items: list[dict]) -> list[dict]:
     return out
 
 
-def line(it: dict, kind: str = "") -> str:
+def line(it: dict) -> str:
     repo = it["repository"]["nameWithOwner"]
-    tag = f" <sub>{kind}</sub>" if kind else ""
     return (
         f"- [**{repo}**](https://github.com/{repo}) · {md_escape(it['title'])} "
-        f"[#{it['number']}]({it['url']}){tag}"
+        f"[#{it['number']}]({it['url']})"
     )
 
 
 def build(token: str) -> str:
-    base = f"author:{USER} is:public -user:{USER}"
-    merged = external(search(f"{base} is:pr is:merged", token))
-    open_prs = external(search(f"{base} is:pr is:open", token))
-    open_issues = external(search(f"{base} is:issue is:open", token))
-
+    merged = external(search(f"author:{USER} is:public -user:{USER} is:pr is:merged", token))
     merged.sort(key=lambda x: (x["mergedAt"], x["repository"]["nameWithOwner"], x["number"]), reverse=True)
-    review = [(i, "PR") for i in open_prs] + [(i, "issue") for i in open_issues]
-    review.sort(key=lambda x: (x[0]["createdAt"], x[0]["repository"]["nameWithOwner"], x[0]["number"]), reverse=True)
-
-    parts = ["**Merged**", ""]
-    parts += [line(i) for i in merged[:MAX_ITEMS]] or ["- Nothing merged yet."]
-    parts += ["", "**In review**", ""]
-    parts += [line(i, k) for i, k in review[:MAX_ITEMS]] or ["- Nothing open right now."]
-    return "\n".join(parts)
+    return "\n".join([line(i) for i in merged[:MAX_ITEMS]] or ["- Nothing merged yet."])
 
 
 def main() -> None:
