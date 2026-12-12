@@ -36,6 +36,8 @@ I write (mostly in Chinese) at [**Qlog**](https://cupid-blog.pages.dev/fall/): p
 Pull requests merged into other people's repositories (updated daily).
 
 <!-- OSS:START -->
+- [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) · docs(data-analysis): read the user's data dictionary before writing SQL [#9194](https://github.com/bytedance/deer-flow/pull/9194)
+- [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) · fix(agents): keep the system prompt stable across tool calls [#9171](https://github.com/bytedance/deer-flow/pull/9171)
 - [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) · fix(data-analysis): explain non-UTF-8 CSV import failures [#9076](https://github.com/bytedance/deer-flow/pull/9076)
 - [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) · fix(data-analysis): convert nested values in JSON exports [#9098](https://github.com/bytedance/deer-flow/pull/9098)
 - [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) · fix(data-analysis): export DECIMAL results as JSON numbers [#9087](https://github.com/bytedance/deer-flow/pull/9087)
