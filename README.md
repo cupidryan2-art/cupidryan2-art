@@ -36,6 +36,8 @@ I write (mostly in Chinese) at [**Qlog**](https://cupid-blog.pages.dev/fall/): p
 Pull requests merged into other people's repositories (updated daily).
 
 <!-- OSS:START -->
+- [**Canner/WrenAI**](https://github.com/Canner/WrenAI) · fix(genbi): pin a wren-core-wasm version that can load composite primary keys [#2957](https://github.com/Canner/WrenAI/pull/2957)
+- [**Canner/WrenAI**](https://github.com/Canner/WrenAI) · fix(core): map parameterized decimal types such as DECIMAL(12, 2) to Arrow decimals [#2956](https://github.com/Canner/WrenAI/pull/2956)
 - [**simonw/datasette**](https://github.com/simonw/datasette) · Return HTTP 400 for invalid \_json\_infinity values [#3210](https://github.com/simonw/datasette/pull/3210)
 - [**simonw/sqlite-utils**](https://github.com/simonw/sqlite-utils) · Guard transform against mixed-case foreign key targets [#1038](https://github.com/simonw/sqlite-utils/pull/1038)
 - [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) · docs(data-analysis): read the user's data dictionary before writing SQL [#9194](https://github.com/bytedance/deer-flow/pull/9194)
