@@ -36,6 +36,7 @@ I write (mostly in Chinese) at [**Qlog**](https://cupid-blog.pages.dev/fall/): p
 Pull requests merged into other people's repositories (updated daily).
 
 <!-- OSS:START -->
+- [**PrefectHQ/fastmcp**](https://github.com/PrefectHQ/fastmcp) · Carry the whole fastmcp.json environment in fastmcp install [#7446](https://github.com/PrefectHQ/fastmcp/pull/7446)
 - [**Canner/WrenAI**](https://github.com/Canner/WrenAI) · fix(genbi): pin a wren-core-wasm version that can load composite primary keys [#2957](https://github.com/Canner/WrenAI/pull/2957)
 - [**Canner/WrenAI**](https://github.com/Canner/WrenAI) · fix(core): map parameterized decimal types such as DECIMAL(12, 2) to Arrow decimals [#2956](https://github.com/Canner/WrenAI/pull/2956)
 - [**simonw/datasette**](https://github.com/simonw/datasette) · Return HTTP 400 for invalid \_json\_infinity values [#3210](https://github.com/simonw/datasette/pull/3210)
